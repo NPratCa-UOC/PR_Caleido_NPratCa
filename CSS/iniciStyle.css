@@ -1,0 +1,106 @@
+/*Columna esquerra: logotip i pregunta*/
+.pregunta-repte {
+    font-weight: 500;
+    font-size: 37px;
+    max-width: 280px;
+    margin-top: 50px; /*Marge superior per separar la pregunta del logo*/
+}
+
+/*Columna dreta: 3 targetes*/
+.columna-dreta {
+    gap: 36px;
+}
+
+/*Targetes dels jocs*/
+.targeta-GRADIENT,
+.targeta-TROBAM {
+    width: 100%;
+    max-width: 800px;
+    min-height: 181.61px;
+    border-radius: 30px;
+    padding: 23px 41px 16px 41px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    box-sizing: border-box;
+    /*box-shadow: 0 5px 5px rgba(0, 0, 0, 0.6);*/
+}
+
+.targeta-GRADIENT {
+    background-color: rgba(225, 140, 159, 1);
+    color: black;
+}
+
+.targeta-TROBAM {
+    background-color: rgba(118, 110, 142, 1);
+    color: white;
+}
+
+.targeta-CONNEXIONS {
+    background-color: rgba(237, 192, 86, 1);
+    color: black;
+}
+
+/*Col·locació de la informació a l'esquerra de la targeta*/
+.info-esquerra {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.info-esquerra h2 {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.info-esquerra p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+}
+
+/*Botons JUGAR*/
+.boto-jugar {
+    margin-top: 10px;
+    display: inline-flex;
+    background-color: white;
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 25px;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    width: 150px;
+    padding: 7px 34px;
+    border-radius: 999px;
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.6);
+}
+
+.boto-jugar:hover {
+    box-shadow: inset 5px 5px 5px rgba(0, 0, 0, 0.8);
+    transform: translateY(5px);
+}
+
+/*Col·locació de la imatge a la dreta de la targeta*/
+.imatge-dreta {
+    width: 300px;
+    height: 175px;
+    /*aspect-ratio: 4 / 3;*/
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.imatge-dreta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

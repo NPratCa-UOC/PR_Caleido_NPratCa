@@ -1,0 +1,87 @@
+/*Tipografies*/
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*S'importen les tipografies seleccionades amb totes les seves característiques i estils del web de Google Fonts*/
+
+/*Cos*/
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%; /*L'ample total del cos de la pantalla serà el total del dispositiu*/
+    height: 100vh; /*L'altura total del cos de la pantalla serà el total del dispositiu*/
+    display: flex;
+    flex-direction: column;
+    font-family: "Bitter", serif;
+    /*overflow-x: hidden; /*amaga el desbordament. un cop tot ben posat ho treurem per veure.*/
+}
+
+/*Contenidors de les pantalles inici i joc que contenen les dues columnes on es distribuiran els elements*/
+.contenidor-pantalles {
+    flex: 1;
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+    padding: 24px 50px;
+    display: grid;
+    grid-template-columns: 280px 1fr; /*Columna esquerra fixa on hi ha el logo*/
+    gap: 50px;
+    align-items: stretch; /*Fa que les dues columnes ocupin tota l'alçada de la pantalla*/
+    box-sizing: border-box;
+}
+
+/*Col·locació del logo petit a les pantalles a la columna esquerra*/
+.columna-esquerra {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logoPetit {
+    display: block;
+    width: 141px;
+    height: auto;
+    margin: 67px 0 20px 0;
+}
+
+/*Col·locació de les targetes o el joc + informació*/
+.columna-dreta {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*Es centra les targestes o el joc i informació a la columna dreta*/
+    justify-content: center;
+}
+
+/*Peu de pàgina*/
+.peu-pagina {
+    background-color: rgba(21, 127, 103, 1);
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    width: 100%;
+    height: 55px;
+    flex-shrink: 0; /*Això impedeix que el footer s'aixafi*/
+    /*padding: 2px 0;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /*Centra els elements VERTICALMENT*/
+    align-items: center; /*Centra els elements HORITZONTALMENT*/
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+.llista-footer {
+    list-style: none; /*Elimina els elements d'estil de la llista (punts)*/
+    margin: 0;
+    padding: 0;
+    display: flex; /*Col·loca els elements <li> en fila*/
+    align-items: center;
+    gap: 15pt; /*Afegeix la separació exacte entre cada element*/
+}
+
+li .logo-cc {
+    margin: 5px 0;
+    max-height: 35px;
+    width: auto;
+    display: block;
+}

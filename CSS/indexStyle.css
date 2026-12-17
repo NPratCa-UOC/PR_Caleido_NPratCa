@@ -1,0 +1,54 @@
+/*Cos*/
+.contenidor-index {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*Centra els elements HORITZONTALMENT*/
+    justify-content: space-evenly; /*Centra els elements VERTICALMENT*/
+    /*space-evenly reparteix/separa els elements (blocs com <div>) amb el mateix espai per a tots*/
+    gap: 16px;
+    text-align: center;
+}
+
+.logoHome {
+    width: 310px;
+    height: auto;
+    margin: 10px;
+}
+
+
+/*Frases*/
+.frasesIndex {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.frasesIndex p.pregunta {
+    margin-top: 0;
+}
+
+.frasesIndex p.fPreparat {
+    margin-bottom: 0;
+}
+
+
+/*Botó COMENCEM!*/
+.boto-comencem {
+    display: inline-flex;
+    background-color: rgba(225, 140, 159, 1);
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 37px;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.8);
+}
+
+.boto-comencem:hover {
+    box-shadow: inset 8px 8px 8px rgba(0, 0, 0, 0.6); /*L'inset inverterix l'ombra paral·lela, la posa a dins*/
+    transform: translateY(5px); /*Amb aquestes propietats es desplaça el botó 5px verticalment, cap avall perquè el valor és positiu*/
+}
