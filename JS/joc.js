@@ -14,25 +14,25 @@ const dadesJocs = {
     },
 };
 
-// 1. Llegim el paràmetre ?repte=... de la URL
+//Es llegeix el paràmetre ?repte=... de la URL per saber quin joc carregar.
 const pantallaJoc = new URLSearchParams(window.location.search);
-const repteActual = pantallaJoc.get("repte") || "gradientGame"; // Per defecte carrega el primer si s'obre joc.html directament
-const faseActual = pantallaJoc.get("fase"); //Aquí comprovem si venim de ?fase=preguntes
+const repteActual = pantallaJoc.get("repte") || "gradientGame"; //Per defecte es carrega GRADIENT si s'obre joc.html directament.
+const faseActual = pantallaJoc.get("fase"); //Es comprova si s'ha indicat anar directament a la fase de preguntes.
 
-// 2. Recuperem la configuració del repte
+//Es recupera la configuració del repte actual (o s'utilitza Gradient per seguretat si el paràmetre no existeix).
 const config = dadesJocs[repteActual] || dadesJocs.gradientGame;
 
-// 3. Actualitzem el títol de la pestanya i els textos de la pantalla
+//Es poersonalitza el títol de la pestanya i els textos visibles de la pantalla de joc.
 document.title = config.titol_Pestanya;
 document.getElementById("titol-joc").textContent = config.titol;
 document.getElementById("descripcio-joc").textContent = config.descripcio;
 document.getElementById("text-instruccions").textContent = config.instruccions_Joc;
 
-// 4. Punt d'entrada per carregar la lògica de cada minijoc dins de #area-joc
+//Es carrega, s'inicia el joc corresponent dins de #area-joc.
 const areaJoc = document.getElementById("area-joc");
 
 if (faseActual === "preguntes" && typeof pantallaPreguntes === "function") {
-    // Si s'ha recarregat amb ?fase=preguntes, obrim directament les preguntes
+    //Si es carrega amb ?fase=preguntes, es mostra la pantalla de preguntes.
     pantallaPreguntes(areaJoc, repteActual);
 } else if (repteActual === "gradientGame") {
     jocGradient();
